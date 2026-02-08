@@ -12,12 +12,12 @@ export const POPULAR_BANKS: Bank[] = [
 ];
 
 export const RELATIONSHIPS = [
-  'Người yêu cũ (Ex)',
-  'Sếp (Boss)',
-  'Bạn thân (Bestie)',
-  'Họ hàng (Relative)',
-  'Crush',
-  'Đồng nghiệp (Colleague)',
+  'Ex-Lover',     // Thay cho: Người yêu cũ
+  'Boss',         // Thay cho: Sếp
+  'Best Friend',  // Thay cho: Bạn thân
+  'Relative',     // Thay cho: Họ hàng
+  'Crush',        // Giữ nguyên
+  'Colleague',    // Thay cho: Đồng nghiệp
 ];
 
 export const SAMPLE_WISHES = [
